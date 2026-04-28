@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta azul da Prússia -->
+    <color name="purple_200">#4C6E86</color>      <!-- vamos usar como cor "clara" -->
+    <color name="purple_500">#003153</color>      <!-- azul da Prússia principal -->
+    <color name="purple_700">#001B2A</color>      <!-- azul bem escuro -->
+
+    <color name="teal_200">#668397</color>        <!-- azul médio-claro -->
+    <color name="teal_700">#325A75</color>        <!-- azul intermediário -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#5A5A5A</color>
+</resources>
